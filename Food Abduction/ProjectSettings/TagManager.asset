@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Nave
+  - PowerUp
+  - Food
+  - Floor
+  - Limit
+  - Ray
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BG -4
+    uniqueID: 3976253267
+    locked: 0
+  - name: BG -3
+    uniqueID: 412180511
+    locked: 0
+  - name: BG -2
+    uniqueID: 1780024899
+    locked: 0
+  - name: BG -1
+    uniqueID: 2587079417
+    locked: 0
+  - name: Player 0
+    uniqueID: 866652883
+    locked: 0
+  - name: Front 1
+    uniqueID: 54398827
+    locked: 0
+  - name: Front2
+    uniqueID: 3111513593
+    locked: 0
+  - name: Front 3
+    uniqueID: 2418645197
+    locked: 0
+  - name: Front 4
+    uniqueID: 1471804155
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
