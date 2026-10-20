@@ -1,0 +1,834 @@
+fileFormatVersion: 2
+guid: 1a2bcbd369645804a8a3549d2150e801
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 535114420098561868
+    second: Fondo Estrellas - Venus_0
+  - first:
+      213: 3698894889645468178
+    second: Fondo Estrellas - Venus_1
+  - first:
+      213: -5112460997952129329
+    second: Fondo Estrellas - Venus_2
+  - first:
+      213: 671909122895599458
+    second: Fondo Estrellas - Venus_3
+  - first:
+      213: -5416597603019762246
+    second: Fondo Estrellas - Venus_4
+  - first:
+      213: -7832585714998504870
+    second: Fondo Estrellas - Venus_5
+  - first:
+      213: -5848593073930833352
+    second: Fondo Estrellas - Venus_6
+  - first:
+      213: 5421269043014548260
+    second: Fondo Estrellas - Venus_7
+  - first:
+      213: 8356527588979276964
+    second: Fondo Estrellas - Venus_8
+  - first:
+      213: -4089789400098206295
+    second: Fondo Estrellas - Venus_9
+  - first:
+      213: -1715191628792471244
+    second: Fondo Estrellas - Venus_10
+  - first:
+      213: -6610465881532332286
+    second: Fondo Estrellas - Venus_11
+  - first:
+      213: 2668786156441703289
+    second: Fondo Estrellas - Venus_12
+  - first:
+      213: 5036910251125543306
+    second: Fondo Estrellas - Venus_13
+  - first:
+      213: 3725086019329692332
+    second: Fondo Estrellas - Venus_14
+  - first:
+      213: 4176883869042161727
+    second: Fondo Estrellas - Venus_15
+  - first:
+      213: -3443668808869260317
+    second: Fondo Estrellas - Venus_16
+  - first:
+      213: 3338953519502036847
+    second: Fondo Estrellas - Venus_17
+  - first:
+      213: -6815522107767730154
+    second: Fondo Estrellas - Venus_18
+  - first:
+      213: 8751614396017157599
+    second: Fondo Estrellas - Venus_19
+  - first:
+      213: 2188005393548419991
+    second: Fondo Estrellas - Venus_20
+  - first:
+      213: 7633178675510887143
+    second: Fondo Estrellas - Venus_21
+  - first:
+      213: 9046854280709373605
+    second: Fondo Estrellas - Venus_22
+  - first:
+      213: 4585996773858607415
+    second: Fondo Estrellas - Venus_23
+  - first:
+      213: -9154463963677495279
+    second: Fondo Estrellas - Venus_24
+  - first:
+      213: 4516147882577563330
+    second: Fondo Estrellas - Venus_25
+  - first:
+      213: -3395295776359439401
+    second: Fondo Estrellas - Venus_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_0
+      rect:
+        serializedVersion: 2
+        x: 4111
+        y: 1449
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47f92cdabb1d6700800000000000000
+      internalID: 535114420098561868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_1
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 1377
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a63d6fd4d155330800000000000000
+      internalID: 3698894889645468178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_2
+      rect:
+        serializedVersion: 2
+        x: 2544
+        y: 1106
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc636013fc3ec09b0800000000000000
+      internalID: -5112460997952129329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_3
+      rect:
+        serializedVersion: 2
+        x: 3294
+        y: 1095
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267598f89c9135900800000000000000
+      internalID: 671909122895599458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_4
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1034
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab556ccad2164d4b0800000000000000
+      internalID: -5416597603019762246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_5
+      rect:
+        serializedVersion: 2
+        x: 2864
+        y: 1007
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5217b08ac01d4390800000000000000
+      internalID: -7832585714998504870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_6
+      rect:
+        serializedVersion: 2
+        x: 4339
+        y: 1058
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832fa80269f95dea0800000000000000
+      internalID: -5848593073930833352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_7
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 986
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b34b4b8773c3b40800000000000000
+      internalID: 5421269043014548260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_8
+      rect:
+        serializedVersion: 2
+        x: 3566
+        y: 915
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac7cd0419958f370800000000000000
+      internalID: 8356527588979276964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_9
+      rect:
+        serializedVersion: 2
+        x: 4100
+        y: 927
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad0df095362e37c0800000000000000
+      internalID: -4089789400098206295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_10
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 750
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431e9141d4a6238e0800000000000000
+      internalID: -1715191628792471244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_11
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 752
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2070d63fd48e244a0800000000000000
+      internalID: -6610465881532332286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_12
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 664
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97310349ede690520800000000000000
+      internalID: 2668786156441703289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_13
+      rect:
+        serializedVersion: 2
+        x: 3521
+        y: 704
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a819cdbcf23b6e540800000000000000
+      internalID: 5036910251125543306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_14
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 608
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca29beb8ff922b330800000000000000
+      internalID: 3725086019329692332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_15
+      rect:
+        serializedVersion: 2
+        x: 3091
+        y: 616
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f383152bfb547f930800000000000000
+      internalID: 4176883869042161727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_16
+      rect:
+        serializedVersion: 2
+        x: 1998
+        y: 572
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e35143b671a530d0800000000000000
+      internalID: -3443668808869260317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_17
+      rect:
+        serializedVersion: 2
+        x: 2532
+        y: 584
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f85731988565e20800000000000000
+      internalID: 3338953519502036847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_18
+      rect:
+        serializedVersion: 2
+        x: 3793
+        y: 524
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610deafc0c66a61a0800000000000000
+      internalID: -6815522107767730154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_19
+      rect:
+        serializedVersion: 2
+        x: 4327
+        y: 536
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd52cc5dceaf37970800000000000000
+      internalID: 8751614396017157599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 407
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793a719105b5d5e10800000000000000
+      internalID: 2188005393548419991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_21
+      rect:
+        serializedVersion: 2
+        x: 4183
+        y: 389
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2c9e4209f7ee960800000000000000
+      internalID: 7633178675510887143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_22
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 359
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae77683902ec8d70800000000000000
+      internalID: 9046854280709373605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_23
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 265
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7310ee6a4cbb4af30800000000000000
+      internalID: 4585996773858607415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_24
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 217
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11073e7078fc4f080800000000000000
+      internalID: -9154463963677495279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_25
+      rect:
+        serializedVersion: 2
+        x: 2616
+        y: 46
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce0b2652949cae30800000000000000
+      internalID: 4516147882577563330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas - Venus_26
+      rect:
+        serializedVersion: 2
+        x: 4411
+        y: 0
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d326befa7c71e0d0800000000000000
+      internalID: -3395295776359439401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fondo Estrellas - Venus_0: 535114420098561868
+      Fondo Estrellas - Venus_1: 3698894889645468178
+      Fondo Estrellas - Venus_10: -1715191628792471244
+      Fondo Estrellas - Venus_11: -6610465881532332286
+      Fondo Estrellas - Venus_12: 2668786156441703289
+      Fondo Estrellas - Venus_13: 5036910251125543306
+      Fondo Estrellas - Venus_14: 3725086019329692332
+      Fondo Estrellas - Venus_15: 4176883869042161727
+      Fondo Estrellas - Venus_16: -3443668808869260317
+      Fondo Estrellas - Venus_17: 3338953519502036847
+      Fondo Estrellas - Venus_18: -6815522107767730154
+      Fondo Estrellas - Venus_19: 8751614396017157599
+      Fondo Estrellas - Venus_2: -5112460997952129329
+      Fondo Estrellas - Venus_20: 2188005393548419991
+      Fondo Estrellas - Venus_21: 7633178675510887143
+      Fondo Estrellas - Venus_22: 9046854280709373605
+      Fondo Estrellas - Venus_23: 4585996773858607415
+      Fondo Estrellas - Venus_24: -9154463963677495279
+      Fondo Estrellas - Venus_25: 4516147882577563330
+      Fondo Estrellas - Venus_26: -3395295776359439401
+      Fondo Estrellas - Venus_3: 671909122895599458
+      Fondo Estrellas - Venus_4: -5416597603019762246
+      Fondo Estrellas - Venus_5: -7832585714998504870
+      Fondo Estrellas - Venus_6: -5848593073930833352
+      Fondo Estrellas - Venus_7: 5421269043014548260
+      Fondo Estrellas - Venus_8: 8356527588979276964
+      Fondo Estrellas - Venus_9: -4089789400098206295
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: f653560a1981a8e4a9275e2433bcb761
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6452478625613445455
+    second: FoodAbduction_0
+  - first:
+      213: -5864911566238672789
+    second: FoodAbduction_1
+  - first:
+      213: 1268937801161459272
+    second: FoodAbduction_2
+  - first:
+      213: 8426983893719631220
+    second: FoodAbduction_3
+  - first:
+      213: -1612090911624589542
+    second: FoodAbduction_4
+  - first:
+      213: -8691431370795596071
+    second: FoodAbduction_5
+  - first:
+      213: 8044643148597528754
+    second: FoodAbduction_6
+  - first:
+      213: 2962131297593819354
+    second: FoodAbduction_7
+  - first:
+      213: 5726887190022055294
+    second: FoodAbduction_8
+  - first:
+      213: -5069844218719874347
+    second: FoodAbduction_9
+  - first:
+      213: 6364543609362451874
+    second: FoodAbduction_10
+  - first:
+      213: 6576337215500850817
+    second: FoodAbduction_11
+  - first:
+      213: 8029179168959792992
+    second: FoodAbduction_12
+  - first:
+      213: -2689807480395894393
+    second: FoodAbduction_13
+  - first:
+      213: -8062050467404623415
+    second: FoodAbduction_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FoodAbduction_0
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 432
+        width: 370
+        height: 478
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f497d709f1fcb8950800000000000000
+      internalID: 6452478625613445455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 499
+        width: 164
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68934f0106ab9ea0800000000000000
+      internalID: -5864911566238672789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_2
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 495
+        width: 194
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8464b40053c2c9110800000000000000
+      internalID: 1268937801161459272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_3
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 494
+        width: 196
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475c8190439a2f470800000000000000
+      internalID: 8426983893719631220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_4
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 496
+        width: 185
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f0bfa6bd3b0a9e0800000000000000
+      internalID: -1612090911624589542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_5
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 433
+        width: 357
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ca0aa735d16780800000000000000
+      internalID: -8691431370795596071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 58
+        width: 286
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b88fe0425054af60800000000000000
+      internalID: 8044643148597528754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_7
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 62
+        width: 258
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0852b98ba9b1920800000000000000
+      internalID: 2962131297593819354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_8
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 62
+        width: 254
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75eff59e8df97f40800000000000000
+      internalID: 5726887190022055294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_9
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 57
+        width: 231
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d252a45b8b44a9b0800000000000000
+      internalID: -5069844218719874347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_10
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 58
+        width: 240
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad088121b6635850800000000000000
+      internalID: 6364543609362451874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_11
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 62
+        width: 219
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1861c15cad7d34b50800000000000000
+      internalID: 6576337215500850817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_12
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 62
+        width: 132
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06780dbe9ef5d6f60800000000000000
+      internalID: 8029179168959792992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_13
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 57
+        width: 282
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78170d80952ebaad0800000000000000
+      internalID: -2689807480395894393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoodAbduction_14
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 62
+        width: 351
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1531180d7dd1090800000000000000
+      internalID: -8062050467404623415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FoodAbduction_0: 6452478625613445455
+      FoodAbduction_1: -5864911566238672789
+      FoodAbduction_10: 6364543609362451874
+      FoodAbduction_11: 6576337215500850817
+      FoodAbduction_12: 8029179168959792992
+      FoodAbduction_13: -2689807480395894393
+      FoodAbduction_14: -8062050467404623415
+      FoodAbduction_2: 1268937801161459272
+      FoodAbduction_3: 8426983893719631220
+      FoodAbduction_4: -1612090911624589542
+      FoodAbduction_5: -8691431370795596071
+      FoodAbduction_6: 8044643148597528754
+      FoodAbduction_7: 2962131297593819354
+      FoodAbduction_8: 5726887190022055294
+      FoodAbduction_9: -5069844218719874347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

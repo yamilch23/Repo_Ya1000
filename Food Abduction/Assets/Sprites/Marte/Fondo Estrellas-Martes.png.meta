@@ -1,0 +1,2654 @@
+fileFormatVersion: 2
+guid: 410deed5528a9434f880f64778d06c07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2382521371633170924
+    second: Fondo Estrellas-Martes_0
+  - first:
+      213: 6829477476512471068
+    second: Fondo Estrellas-Martes_1
+  - first:
+      213: -1462483964720187048
+    second: Fondo Estrellas-Martes_2
+  - first:
+      213: 2645437548558286645
+    second: Fondo Estrellas-Martes_3
+  - first:
+      213: 8972016734224680411
+    second: Fondo Estrellas-Martes_4
+  - first:
+      213: 6216266435968394113
+    second: Fondo Estrellas-Martes_5
+  - first:
+      213: -4987579653800671308
+    second: Fondo Estrellas-Martes_6
+  - first:
+      213: -9194507058205259264
+    second: Fondo Estrellas-Martes_7
+  - first:
+      213: -7856562576212366480
+    second: Fondo Estrellas-Martes_8
+  - first:
+      213: -2649197838719522898
+    second: Fondo Estrellas-Martes_9
+  - first:
+      213: -24477544782892055
+    second: Fondo Estrellas-Martes_10
+  - first:
+      213: -7724246179524604619
+    second: Fondo Estrellas-Martes_11
+  - first:
+      213: 15608217694667472
+    second: Fondo Estrellas-Martes_12
+  - first:
+      213: -104837891512612921
+    second: Fondo Estrellas-Martes_13
+  - first:
+      213: -1676466342810148554
+    second: Fondo Estrellas-Martes_14
+  - first:
+      213: -3274158927144355721
+    second: Fondo Estrellas-Martes_15
+  - first:
+      213: -6686495082714529117
+    second: Fondo Estrellas-Martes_16
+  - first:
+      213: 8793808846184611269
+    second: Fondo Estrellas-Martes_17
+  - first:
+      213: -2919448629965042740
+    second: Fondo Estrellas-Martes_18
+  - first:
+      213: 800984926111975977
+    second: Fondo Estrellas-Martes_19
+  - first:
+      213: 6727627597923907314
+    second: Fondo Estrellas-Martes_20
+  - first:
+      213: -5746883297154153020
+    second: Fondo Estrellas-Martes_21
+  - first:
+      213: 8932324413730953384
+    second: Fondo Estrellas-Martes_22
+  - first:
+      213: 7998772906849924780
+    second: Fondo Estrellas-Martes_23
+  - first:
+      213: 4433736896753145944
+    second: Fondo Estrellas-Martes_24
+  - first:
+      213: -5823885706348690238
+    second: Fondo Estrellas-Martes_25
+  - first:
+      213: 7423516098542767526
+    second: Fondo Estrellas-Martes_26
+  - first:
+      213: -2444697516048568976
+    second: Fondo Estrellas-Martes_27
+  - first:
+      213: -1417069994044592066
+    second: Fondo Estrellas-Martes_28
+  - first:
+      213: -9194479943880760286
+    second: Fondo Estrellas-Martes_29
+  - first:
+      213: -5634077675539331414
+    second: Fondo Estrellas-Martes_30
+  - first:
+      213: 3694759927927453559
+    second: Fondo Estrellas-Martes_31
+  - first:
+      213: 1029967336099379730
+    second: Fondo Estrellas-Martes_32
+  - first:
+      213: 5763208058716049295
+    second: Fondo Estrellas-Martes_33
+  - first:
+      213: -8431886475626117147
+    second: Fondo Estrellas-Martes_34
+  - first:
+      213: 7195971870082078164
+    second: Fondo Estrellas-Martes_35
+  - first:
+      213: -4485326094308079029
+    second: Fondo Estrellas-Martes_36
+  - first:
+      213: -6892107431258203831
+    second: Fondo Estrellas-Martes_37
+  - first:
+      213: 4368884472373227628
+    second: Fondo Estrellas-Martes_38
+  - first:
+      213: -5393828832033888110
+    second: Fondo Estrellas-Martes_39
+  - first:
+      213: 4737193554051790636
+    second: Fondo Estrellas-Martes_40
+  - first:
+      213: 7494999516331263060
+    second: Fondo Estrellas-Martes_41
+  - first:
+      213: 1691386431180926266
+    second: Fondo Estrellas-Martes_42
+  - first:
+      213: -9176376510126216777
+    second: Fondo Estrellas-Martes_43
+  - first:
+      213: -8296928619024173296
+    second: Fondo Estrellas-Martes_44
+  - first:
+      213: 8854753551205881631
+    second: Fondo Estrellas-Martes_45
+  - first:
+      213: 7005134005550992615
+    second: Fondo Estrellas-Martes_46
+  - first:
+      213: -3487873853982131585
+    second: Fondo Estrellas-Martes_47
+  - first:
+      213: 8927747987783091078
+    second: Fondo Estrellas-Martes_48
+  - first:
+      213: -1670880976895769023
+    second: Fondo Estrellas-Martes_49
+  - first:
+      213: 5103480476450909269
+    second: Fondo Estrellas-Martes_50
+  - first:
+      213: -2770651517641289372
+    second: Fondo Estrellas-Martes_51
+  - first:
+      213: 6233297513496210122
+    second: Fondo Estrellas-Martes_52
+  - first:
+      213: 5304380822493335736
+    second: Fondo Estrellas-Martes_53
+  - first:
+      213: -348213532896884449
+    second: Fondo Estrellas-Martes_54
+  - first:
+      213: -7416700764507924961
+    second: Fondo Estrellas-Martes_55
+  - first:
+      213: 6955494725539138380
+    second: Fondo Estrellas-Martes_56
+  - first:
+      213: -2608976822113843518
+    second: Fondo Estrellas-Martes_57
+  - first:
+      213: -1537003518647791367
+    second: Fondo Estrellas-Martes_58
+  - first:
+      213: -2168258952646310247
+    second: Fondo Estrellas-Martes_59
+  - first:
+      213: 2078062869480492842
+    second: Fondo Estrellas-Martes_60
+  - first:
+      213: 8685428251096548945
+    second: Fondo Estrellas-Martes_61
+  - first:
+      213: -3381802074645650859
+    second: Fondo Estrellas-Martes_62
+  - first:
+      213: 8231849030358608591
+    second: Fondo Estrellas-Martes_63
+  - first:
+      213: -7836007539346679048
+    second: Fondo Estrellas-Martes_64
+  - first:
+      213: 141877262648196411
+    second: Fondo Estrellas-Martes_65
+  - first:
+      213: -5475017512662243703
+    second: Fondo Estrellas-Martes_66
+  - first:
+      213: 2601287676462185852
+    second: Fondo Estrellas-Martes_67
+  - first:
+      213: -8417961929201500813
+    second: Fondo Estrellas-Martes_68
+  - first:
+      213: 2537249156948380376
+    second: Fondo Estrellas-Martes_69
+  - first:
+      213: -6299050307212964445
+    second: Fondo Estrellas-Martes_70
+  - first:
+      213: -3836129449073206042
+    second: Fondo Estrellas-Martes_71
+  - first:
+      213: 4220628014811597082
+    second: Fondo Estrellas-Martes_72
+  - first:
+      213: 8256733155580457756
+    second: Fondo Estrellas-Martes_73
+  - first:
+      213: -6462135588072417686
+    second: Fondo Estrellas-Martes_74
+  - first:
+      213: 1052974840088272499
+    second: Fondo Estrellas-Martes_75
+  - first:
+      213: -4991694451788524345
+    second: Fondo Estrellas-Martes_76
+  - first:
+      213: 1827996799903030354
+    second: Fondo Estrellas-Martes_77
+  - first:
+      213: -3888083516965564084
+    second: Fondo Estrellas-Martes_78
+  - first:
+      213: 4103721841106785078
+    second: Fondo Estrellas-Martes_79
+  - first:
+      213: 6818789218723010121
+    second: Fondo Estrellas-Martes_80
+  - first:
+      213: 3287450767520100928
+    second: Fondo Estrellas-Martes_81
+  - first:
+      213: 7756463307472595567
+    second: Fondo Estrellas-Martes_82
+  - first:
+      213: 2058147210986736019
+    second: Fondo Estrellas-Martes_83
+  - first:
+      213: -5099167986778958333
+    second: Fondo Estrellas-Martes_84
+  - first:
+      213: 5734062459663210474
+    second: Fondo Estrellas-Martes_85
+  - first:
+      213: 2134576366705067517
+    second: Fondo Estrellas-Martes_86
+  - first:
+      213: -470778010679893468
+    second: Fondo Estrellas-Martes_87
+  - first:
+      213: -6442075533519471511
+    second: Fondo Estrellas-Martes_88
+  - first:
+      213: 574413573238612009
+    second: Fondo Estrellas-Martes_89
+  - first:
+      213: -2000951961285761780
+    second: Fondo Estrellas-Martes_90
+  - first:
+      213: 1793203817295986060
+    second: Fondo Estrellas-Martes_91
+  - first:
+      213: -2883188622302713933
+    second: Fondo Estrellas-Martes_92
+  - first:
+      213: -1257137130630695784
+    second: Fondo Estrellas-Martes_93
+  - first:
+      213: 2703755725863332445
+    second: Fondo Estrellas-Martes_94
+  - first:
+      213: 5106826069087847223
+    second: Fondo Estrellas-Martes_95
+  - first:
+      213: -7860788994846116714
+    second: Fondo Estrellas-Martes_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_0
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 801
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9b8f9709a601120800000000000000
+      internalID: 2382521371633170924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_1
+      rect:
+        serializedVersion: 2
+        x: 2349
+        y: 801
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c189e0da49d27ce50800000000000000
+      internalID: 6829477476512471068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_2
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 806
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859f529259634bbe0800000000000000
+      internalID: -1462483964720187048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_3
+      rect:
+        serializedVersion: 2
+        x: 3898
+        y: 806
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ffb4d2f6b76b420800000000000000
+      internalID: 2645437548558286645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 768
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5825a1fa1038c70800000000000000
+      internalID: 8972016734224680411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_5
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 760
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1836419636d944650800000000000000
+      internalID: 6216266435968394113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_6
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 768
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7ce3eeabe88cab0800000000000000
+      internalID: -4987579653800671308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_7
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 760
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a8ade8b8c866080800000000000000
+      internalID: -9194507058205259264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_8
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 763
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07beb3976f1e7f290800000000000000
+      internalID: -7856562576212366480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_9
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 785
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e36b0a982c3bd0800000000000000
+      internalID: -2649197838719522898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_10
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 763
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3fd3e7dc909aff0800000000000000
+      internalID: -24477544782892055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_11
+      rect:
+        serializedVersion: 2
+        x: 3302
+        y: 752
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d84c74607fdc490800000000000000
+      internalID: -7724246179524604619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_12
+      rect:
+        serializedVersion: 2
+        x: 3959
+        y: 785
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2844f5793773000800000000000000
+      internalID: 15608217694667472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_13
+      rect:
+        serializedVersion: 2
+        x: 4189
+        y: 752
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c36d3e7a8b8ef0800000000000000
+      internalID: -104837891512612921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_14
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 734
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63127e65ebefbb8e0800000000000000
+      internalID: -1676466342810148554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_15
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 763
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778f2619dc9df82d0800000000000000
+      internalID: -3274158927144355721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_16
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 734
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2876a162cc433a0800000000000000
+      internalID: -6686495082714529117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_17
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 763
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd7583dd82e90a70800000000000000
+      internalID: 8793808846184611269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 662
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbceee50f80c77d0800000000000000
+      internalID: -2919448629965042740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_19
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 662
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ac857eb8bad1b00800000000000000
+      internalID: 800984926111975977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_20
+      rect:
+        serializedVersion: 2
+        x: 2218
+        y: 695
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f67e53e7a55d5d50800000000000000
+      internalID: 6727627597923907314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_21
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 682
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5408be618fe30b0800000000000000
+      internalID: -5746883297154153020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_22
+      rect:
+        serializedVersion: 2
+        x: 2749
+        y: 663
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a89bf29abdf5fb70800000000000000
+      internalID: 8932324413730953384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_23
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 695
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6fec75499510f60800000000000000
+      internalID: 7998772906849924780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_24
+      rect:
+        serializedVersion: 2
+        x: 3409
+        y: 704
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8589386773cc78d30800000000000000
+      internalID: 4433736896753145944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_25
+      rect:
+        serializedVersion: 2
+        x: 3636
+        y: 662
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c48c9c6ec66d2fa0800000000000000
+      internalID: -5823885706348690238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_26
+      rect:
+        serializedVersion: 2
+        x: 4295
+        y: 704
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad09066f80a50760800000000000000
+      internalID: 7423516098542767526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_27
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 606
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d25accf80b21ed0800000000000000
+      internalID: -2444697516048568976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_28
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 606
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e307b1f295e855ce0800000000000000
+      internalID: -1417069994044592066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_29
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 653
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224a88a9435a66080800000000000000
+      internalID: -9194479943880760286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_30
+      rect:
+        serializedVersion: 2
+        x: 2808
+        y: 660
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa60588643cbfc1b0800000000000000
+      internalID: -5634077675539331414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_31
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 645
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777b67a249c664330800000000000000
+      internalID: 3694759927927453559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_32
+      rect:
+        serializedVersion: 2
+        x: 3508
+        y: 653
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a757ec5dd2b4e00800000000000000
+      internalID: 1029967336099379730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_33
+      rect:
+        serializedVersion: 2
+        x: 3835
+        y: 645
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f4072d1370bff40800000000000000
+      internalID: 5763208058716049295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_34
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 621
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e782e9acebebfa80800000000000000
+      internalID: -8431886475626117147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_35
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 621
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d512f93a4a3dd360800000000000000
+      internalID: 7195971870082078164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_36
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 639
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a0af67eabe0c1c0800000000000000
+      internalID: -4485326094308079029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_37
+      rect:
+        serializedVersion: 2
+        x: 3478
+        y: 639
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9495606aec05a50a0800000000000000
+      internalID: -6892107431258203831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_38
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 537
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60b680c74561ac30800000000000000
+      internalID: 4368884472373227628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_39
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 537
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2982c5741454525b0800000000000000
+      internalID: -5393828832033888110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_40
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 586
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27f68d4074edb140800000000000000
+      internalID: 4737193554051790636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_41
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 557
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45446a29956930860800000000000000
+      internalID: 7494999516331263060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_42
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 582
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d64707ff2097710800000000000000
+      internalID: 1691386431180926266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_43
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 564
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b920bcbe26f6a080800000000000000
+      internalID: -9176376510126216777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_44
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 560
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017ba4841636bdc80800000000000000
+      internalID: -8296928619024173296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_45
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 542
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f175149b07762ea70800000000000000
+      internalID: 8854753551205881631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_46
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 586
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec40e4634c373160800000000000000
+      internalID: 7005134005550992615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_47
+      rect:
+        serializedVersion: 2
+        x: 3154
+        y: 575
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ab5089535989fc0800000000000000
+      internalID: -3487873853982131585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_48
+      rect:
+        serializedVersion: 2
+        x: 3297
+        y: 554
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68305006e7bb5eb70800000000000000
+      internalID: 8927747987783091078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_49
+      rect:
+        serializedVersion: 2
+        x: 4040
+        y: 575
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1468b2eaa96dfc8e0800000000000000
+      internalID: -1670880976895769023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_50
+      rect:
+        serializedVersion: 2
+        x: 4184
+        y: 554
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c6ff4347433d640800000000000000
+      internalID: 5103480476450909269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_51
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 545
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461189ecf1bac89d0800000000000000
+      internalID: -2770651517641289372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_52
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 545
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca6447201f118650800000000000000
+      internalID: 6233297513496210122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_53
+      rect:
+        serializedVersion: 2
+        x: 2808
+        y: 521
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b01c161142fc9940800000000000000
+      internalID: 5304380822493335736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_54
+      rect:
+        serializedVersion: 2
+        x: 3694
+        y: 521
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1982b103a5ea2bf0800000000000000
+      internalID: -348213532896884449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_55
+      rect:
+        serializedVersion: 2
+        x: 3292
+        y: 479
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16132633f5921990800000000000000
+      internalID: -7416700764507924961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_56
+      rect:
+        serializedVersion: 2
+        x: 3352
+        y: 512
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b0dd0e991e68060800000000000000
+      internalID: 6955494725539138380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_57
+      rect:
+        serializedVersion: 2
+        x: 4179
+        y: 479
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c64daa376d0bcbd0800000000000000
+      internalID: -2608976822113843518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_58
+      rect:
+        serializedVersion: 2
+        x: 4239
+        y: 512
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0197471777baae0800000000000000
+      internalID: -1537003518647791367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_59
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 463
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996c47278fbc8e1e0800000000000000
+      internalID: -2168258952646310247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_60
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 482
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f40547b23c6dc10800000000000000
+      internalID: 2078062869480492842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_61
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 463
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15680cc1af6d88870800000000000000
+      internalID: 8685428251096548945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_62
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 457
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55221104eec6111d0800000000000000
+      internalID: -3381802074645650859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_63
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca2b2334176d3270800000000000000
+      internalID: 8231849030358608591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_64
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 482
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa55ffe8a8e04390800000000000000
+      internalID: -7836007539346679048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_65
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 440
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3db9d16e9c08f100800000000000000
+      internalID: 141877262648196411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_66
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 413
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98669b28494d404b0800000000000000
+      internalID: -5475017512662243703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_67
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 389
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d312a0c51a91420800000000000000
+      internalID: 2601287676462185852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_68
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 413
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dbe25c9346d2b80800000000000000
+      internalID: -8417961929201500813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_69
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 389
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da41925aae163320800000000000000
+      internalID: 2537249156948380376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_70
+      rect:
+        serializedVersion: 2
+        x: 2514
+        y: 418
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad81409e174598a0800000000000000
+      internalID: -6299050307212964445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_71
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 393
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec939b379453cac0800000000000000
+      internalID: -3836129449073206042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_72
+      rect:
+        serializedVersion: 2
+        x: 2998
+        y: 405
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1948ef41dea29a30800000000000000
+      internalID: 4220628014811597082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_73
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 393
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1330971f0fc59270800000000000000
+      internalID: 8256733155580457756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_74
+      rect:
+        serializedVersion: 2
+        x: 3885
+        y: 405
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a669886abe1e156a0800000000000000
+      internalID: -6462135588072417686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_75
+      rect:
+        serializedVersion: 2
+        x: 2938
+        y: 372
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e92e4c90bec9e00800000000000000
+      internalID: 1052974840088272499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_76
+      rect:
+        serializedVersion: 2
+        x: 3824
+        y: 372
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c45bddd750f9bab0800000000000000
+      internalID: -4991694451788524345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_77
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 314
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c55c487695e5910800000000000000
+      internalID: 1827996799903030354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_78
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 291
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41573a24a0ca0ac0800000000000000
+      internalID: -3888083516965564084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_79
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 269
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6339e24a54953f830800000000000000
+      internalID: 4103721841106785078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9469f3cbaa431ae50800000000000000
+      internalID: 6818789218723010121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_81
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 208
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042fe9e2e0f5f9d20800000000000000
+      internalID: 3287450767520100928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_82
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 149
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a614b584e74ab60800000000000000
+      internalID: 7756463307472595567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_83
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 212
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399435edbf1009c10800000000000000
+      internalID: 2058147210986736019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_84
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 188
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3061ff98bbd1c39b0800000000000000
+      internalID: -5099167986778958333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_85
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 208
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7d02c3d6b739f40800000000000000
+      internalID: 5734062459663210474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_86
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 149
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5466365e98f9d10800000000000000
+      internalID: 2134576366705067517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_87
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 212
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4222c51c4e57779f0800000000000000
+      internalID: -470778010679893468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_88
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 166
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c36501f662996a0800000000000000
+      internalID: -6442075533519471511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_89
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 99
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920ec0bf91ab8f700800000000000000
+      internalID: 574413573238612009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_90
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 99
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05e0feeac03b34e0800000000000000
+      internalID: -2000951961285761780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_91
+      rect:
+        serializedVersion: 2
+        x: 3202
+        y: 97
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d3dcbfe5db2e810800000000000000
+      internalID: 1793203817295986060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_92
+      rect:
+        serializedVersion: 2
+        x: 3302
+        y: 111
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7e23b493bdcf7d0800000000000000
+      internalID: -2883188622302713933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_93
+      rect:
+        serializedVersion: 2
+        x: 4089
+        y: 97
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894bdc6b070cd8ee0800000000000000
+      internalID: -1257137130630695784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_94
+      rect:
+        serializedVersion: 2
+        x: 4189
+        y: 111
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a238fe18ba58520800000000000000
+      internalID: 2703755725863332445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_95
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7338fa1b0471fd640800000000000000
+      internalID: 5106826069087847223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fondo Estrellas-Martes_96
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694b5e3be0ed8e290800000000000000
+      internalID: -7860788994846116714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fondo Estrellas-Martes_0: 2382521371633170924
+      Fondo Estrellas-Martes_1: 6829477476512471068
+      Fondo Estrellas-Martes_10: -24477544782892055
+      Fondo Estrellas-Martes_11: -7724246179524604619
+      Fondo Estrellas-Martes_12: 15608217694667472
+      Fondo Estrellas-Martes_13: -104837891512612921
+      Fondo Estrellas-Martes_14: -1676466342810148554
+      Fondo Estrellas-Martes_15: -3274158927144355721
+      Fondo Estrellas-Martes_16: -6686495082714529117
+      Fondo Estrellas-Martes_17: 8793808846184611269
+      Fondo Estrellas-Martes_18: -2919448629965042740
+      Fondo Estrellas-Martes_19: 800984926111975977
+      Fondo Estrellas-Martes_2: -1462483964720187048
+      Fondo Estrellas-Martes_20: 6727627597923907314
+      Fondo Estrellas-Martes_21: -5746883297154153020
+      Fondo Estrellas-Martes_22: 8932324413730953384
+      Fondo Estrellas-Martes_23: 7998772906849924780
+      Fondo Estrellas-Martes_24: 4433736896753145944
+      Fondo Estrellas-Martes_25: -5823885706348690238
+      Fondo Estrellas-Martes_26: 7423516098542767526
+      Fondo Estrellas-Martes_27: -2444697516048568976
+      Fondo Estrellas-Martes_28: -1417069994044592066
+      Fondo Estrellas-Martes_29: -9194479943880760286
+      Fondo Estrellas-Martes_3: 2645437548558286645
+      Fondo Estrellas-Martes_30: -5634077675539331414
+      Fondo Estrellas-Martes_31: 3694759927927453559
+      Fondo Estrellas-Martes_32: 1029967336099379730
+      Fondo Estrellas-Martes_33: 5763208058716049295
+      Fondo Estrellas-Martes_34: -8431886475626117147
+      Fondo Estrellas-Martes_35: 7195971870082078164
+      Fondo Estrellas-Martes_36: -4485326094308079029
+      Fondo Estrellas-Martes_37: -6892107431258203831
+      Fondo Estrellas-Martes_38: 4368884472373227628
+      Fondo Estrellas-Martes_39: -5393828832033888110
+      Fondo Estrellas-Martes_4: 8972016734224680411
+      Fondo Estrellas-Martes_40: 4737193554051790636
+      Fondo Estrellas-Martes_41: 7494999516331263060
+      Fondo Estrellas-Martes_42: 1691386431180926266
+      Fondo Estrellas-Martes_43: -9176376510126216777
+      Fondo Estrellas-Martes_44: -8296928619024173296
+      Fondo Estrellas-Martes_45: 8854753551205881631
+      Fondo Estrellas-Martes_46: 7005134005550992615
+      Fondo Estrellas-Martes_47: -3487873853982131585
+      Fondo Estrellas-Martes_48: 8927747987783091078
+      Fondo Estrellas-Martes_49: -1670880976895769023
+      Fondo Estrellas-Martes_5: 6216266435968394113
+      Fondo Estrellas-Martes_50: 5103480476450909269
+      Fondo Estrellas-Martes_51: -2770651517641289372
+      Fondo Estrellas-Martes_52: 6233297513496210122
+      Fondo Estrellas-Martes_53: 5304380822493335736
+      Fondo Estrellas-Martes_54: -348213532896884449
+      Fondo Estrellas-Martes_55: -7416700764507924961
+      Fondo Estrellas-Martes_56: 6955494725539138380
+      Fondo Estrellas-Martes_57: -2608976822113843518
+      Fondo Estrellas-Martes_58: -1537003518647791367
+      Fondo Estrellas-Martes_59: -2168258952646310247
+      Fondo Estrellas-Martes_6: -4987579653800671308
+      Fondo Estrellas-Martes_60: 2078062869480492842
+      Fondo Estrellas-Martes_61: 8685428251096548945
+      Fondo Estrellas-Martes_62: -3381802074645650859
+      Fondo Estrellas-Martes_63: 8231849030358608591
+      Fondo Estrellas-Martes_64: -7836007539346679048
+      Fondo Estrellas-Martes_65: 141877262648196411
+      Fondo Estrellas-Martes_66: -5475017512662243703
+      Fondo Estrellas-Martes_67: 2601287676462185852
+      Fondo Estrellas-Martes_68: -8417961929201500813
+      Fondo Estrellas-Martes_69: 2537249156948380376
+      Fondo Estrellas-Martes_7: -9194507058205259264
+      Fondo Estrellas-Martes_70: -6299050307212964445
+      Fondo Estrellas-Martes_71: -3836129449073206042
+      Fondo Estrellas-Martes_72: 4220628014811597082
+      Fondo Estrellas-Martes_73: 8256733155580457756
+      Fondo Estrellas-Martes_74: -6462135588072417686
+      Fondo Estrellas-Martes_75: 1052974840088272499
+      Fondo Estrellas-Martes_76: -4991694451788524345
+      Fondo Estrellas-Martes_77: 1827996799903030354
+      Fondo Estrellas-Martes_78: -3888083516965564084
+      Fondo Estrellas-Martes_79: 4103721841106785078
+      Fondo Estrellas-Martes_8: -7856562576212366480
+      Fondo Estrellas-Martes_80: 6818789218723010121
+      Fondo Estrellas-Martes_81: 3287450767520100928
+      Fondo Estrellas-Martes_82: 7756463307472595567
+      Fondo Estrellas-Martes_83: 2058147210986736019
+      Fondo Estrellas-Martes_84: -5099167986778958333
+      Fondo Estrellas-Martes_85: 5734062459663210474
+      Fondo Estrellas-Martes_86: 2134576366705067517
+      Fondo Estrellas-Martes_87: -470778010679893468
+      Fondo Estrellas-Martes_88: -6442075533519471511
+      Fondo Estrellas-Martes_89: 574413573238612009
+      Fondo Estrellas-Martes_9: -2649197838719522898
+      Fondo Estrellas-Martes_90: -2000951961285761780
+      Fondo Estrellas-Martes_91: 1793203817295986060
+      Fondo Estrellas-Martes_92: -2883188622302713933
+      Fondo Estrellas-Martes_93: -1257137130630695784
+      Fondo Estrellas-Martes_94: 2703755725863332445
+      Fondo Estrellas-Martes_95: 5106826069087847223
+      Fondo Estrellas-Martes_96: -7860788994846116714
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

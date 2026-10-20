@@ -1,0 +1,336 @@
+fileFormatVersion: 2
+guid: 51999fe58f310a04da30964fd5253038
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3961783928445158511
+    second: VictoriaRaton_0
+  - first:
+      213: -8912713908740924907
+    second: VictoriaRaton_1
+  - first:
+      213: 4665433271104765547
+    second: VictoriaRaton_2
+  - first:
+      213: -2996694046555471965
+    second: VictoriaRaton_3
+  - first:
+      213: -2938062820813600130
+    second: VictoriaRaton_4
+  - first:
+      213: -8307698405331202593
+    second: VictoriaRaton_5
+  - first:
+      213: -1012070454002394381
+    second: VictoriaRaton_6
+  - first:
+      213: -8601047931496828505
+    second: VictoriaRaton_7
+  - first:
+      213: 7872597685948228053
+    second: VictoriaRaton_8
+  - first:
+      213: 1158496549199841696
+    second: VictoriaRaton_9
+  - first:
+      213: 9085591360525764516
+    second: VictoriaRaton_10
+  - first:
+      213: -1983287254170935961
+    second: VictoriaRaton_11
+  - first:
+      213: -5064915103674076457
+    second: VictoriaRaton_12
+  - first:
+      213: 7738323452892752436
+    second: VictoriaRaton_13
+  - first:
+      213: 5273745517455354515
+    second: VictoriaRaton_14
+  - first:
+      213: 821522180475733149
+    second: VictoriaRaton_15
+  - first:
+      213: -1651775864615312134
+    second: VictoriaRaton_16
+  - first:
+      213: -3429166953641143695
+    second: VictoriaRaton_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VictoriaRaton_0
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bbc2ce18ae409c0800000000000000
+      internalID: -3961783928445158511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoriaRaton_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a50dcebedaf4480800000000000000
+      internalID: -8912713908740924907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoriaRaton_2
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6efc7f67d2feb040800000000000000
+      internalID: 4665433271104765547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoriaRaton_3
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af788e44aa9966d0800000000000000
+      internalID: -2996694046555471965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoriaRaton_4
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a8f955e67e937d0800000000000000
+      internalID: -2938062820813600130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VictoriaRaton_5
+      rect:
+        serializedVersion: 2
+        x: 2355
+        y: 0
+        width: 471
+        height: 694
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd8721015025bc80800000000000000
+      internalID: -8307698405331202593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bdaa776e3c49d064aa400e35d3712efa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VictoriaRaton_0: -3961783928445158511
+      VictoriaRaton_1: -8912713908740924907
+      VictoriaRaton_10: 9085591360525764516
+      VictoriaRaton_11: -1983287254170935961
+      VictoriaRaton_12: -5064915103674076457
+      VictoriaRaton_13: 7738323452892752436
+      VictoriaRaton_14: 5273745517455354515
+      VictoriaRaton_15: 821522180475733149
+      VictoriaRaton_16: -1651775864615312134
+      VictoriaRaton_17: -3429166953641143695
+      VictoriaRaton_2: 4665433271104765547
+      VictoriaRaton_3: -2996694046555471965
+      VictoriaRaton_4: -2938062820813600130
+      VictoriaRaton_5: -8307698405331202593
+      VictoriaRaton_6: -1012070454002394381
+      VictoriaRaton_7: -8601047931496828505
+      VictoriaRaton_8: 7872597685948228053
+      VictoriaRaton_9: 1158496549199841696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
