@@ -931,7 +931,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0513adcfa0000d418ef5bbd008e0f91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuController
-  nombreEscenaJuego: Luna
+  nombreEscenaJuego: Controles
 --- !u!1 &1674091133
 GameObject:
   m_ObjectHideFlags: 0

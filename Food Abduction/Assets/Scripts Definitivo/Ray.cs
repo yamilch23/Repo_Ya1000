@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class Ray : MonoBehaviour
 {
+
     [Header("Configuración")]
     public float duracionRayo = 0.2f;
     public float tiempoRecarga = 2f;
