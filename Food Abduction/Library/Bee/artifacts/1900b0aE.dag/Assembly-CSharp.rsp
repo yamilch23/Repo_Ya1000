@@ -548,12 +548,12 @@
 "Assets/Scripts Definitivo/PowerUpSpawner.cs"
 "Assets/Scripts Definitivo/Powerup.cs"
 "Assets/Scripts Definitivo/Ray.cs"
+"Assets/Scripts Definitivo/ResultsManager.cs"
 "Assets/Scripts Definitivo/SalirAlMenu.cs"
 "Assets/Scripts Definitivo/SceneFadeIn.cs"
 "Assets/Scripts Definitivo/SimpleInput.cs"
+"Assets/Scripts Definitivo/TransicionNiveles.cs"
 "Assets/Scripts Definitivo/UiManager.cs"
-"Assets/Scripts/ScreenFader.cs"
-"Assets/Scripts/TransicionNiveles.cs"
 -langversion:9.0
 /deterministic
 /optimize+

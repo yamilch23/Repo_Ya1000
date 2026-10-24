@@ -495,7 +495,7 @@
 /debug:portable
 /nologo
 /RuntimeMetadataVersion:v4.0.30319
--ruleset:"C:/Users/Nitro/Desktop/Trabajos/Videojuegos/Food Abduction/Library/ImmutablePackage.ruleset"
+-ruleset:"C:/Users/cuent/OneDrive/Escritorio/Rafa/Repo_Ya1000/Food Abduction/Library/ImmutablePackage.ruleset"
 /nowarn:0169
 /nowarn:0649
 /nowarn:0282

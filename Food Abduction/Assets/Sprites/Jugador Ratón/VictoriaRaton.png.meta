@@ -99,7 +99,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -169,7 +169,7 @@ TextureImporter:
       name: VictoriaRaton_0
       rect:
         serializedVersion: 2
-        x: 471
+        x: 0
         y: 0
         width: 471
         height: 694
@@ -191,7 +191,7 @@ TextureImporter:
       name: VictoriaRaton_1
       rect:
         serializedVersion: 2
-        x: 0
+        x: 471
         y: 0
         width: 471
         height: 694
@@ -309,26 +309,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":471.0,"y":694.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       VictoriaRaton_0: -3961783928445158511
       VictoriaRaton_1: -8912713908740924907
-      VictoriaRaton_10: 9085591360525764516
-      VictoriaRaton_11: -1983287254170935961
-      VictoriaRaton_12: -5064915103674076457
-      VictoriaRaton_13: 7738323452892752436
-      VictoriaRaton_14: 5273745517455354515
-      VictoriaRaton_15: 821522180475733149
-      VictoriaRaton_16: -1651775864615312134
-      VictoriaRaton_17: -3429166953641143695
       VictoriaRaton_2: 4665433271104765547
       VictoriaRaton_3: -2996694046555471965
       VictoriaRaton_4: -2938062820813600130
       VictoriaRaton_5: -8307698405331202593
-      VictoriaRaton_6: -1012070454002394381
-      VictoriaRaton_7: -8601047931496828505
-      VictoriaRaton_8: 7872597685948228053
-      VictoriaRaton_9: 1158496549199841696
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

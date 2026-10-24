@@ -84,7 +84,7 @@ MonoBehaviour:
   velocidadAumento: 0.5
   cooldownTime: 1
   tiempoMaximoCarga: 5
-  teclaCarga: 97
+  teclaCarga: 108
 --- !u!1 &1724625515257777481
 GameObject:
   m_ObjectHideFlags: 0
@@ -179,7 +179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86c8f3c09d3503e4a966de9468e9030e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameplayManager
-  nombreSiguienteEscena: 
+  nombreSiguienteEscena: Marte
   tiempoPorTurno: 30
   prefabGato: {fileID: 3452644126434597550, guid: b5a64c4123ceb5442a1edb90cf95ec07, type: 3}
   prefabRaton: {fileID: 4419178409993308127, guid: 20b9b7f695e37b140b718ac6f34d2dab, type: 3}
